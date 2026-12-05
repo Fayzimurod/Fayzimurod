@@ -1,7 +1,7 @@
 <!-- <p>
 looming 
 liked that one music 🎵 🎶 
-that's seems like i will marry her (kinda goal - not kinda, exactly.) 
+that's seems like i will marry her (kinda goal - not kinda, exactly.) she replyies word "хоп"
 wanna get telegram username 
 
 + 1 new publication 
