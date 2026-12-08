@@ -161,8 +161,7 @@ pay more attention about listening to music
 </a>
 <a href="https://user-badge.committers.top/united_states_private/Fayzimurod">
    <img src="https://user-badge.committers.top/united_states_private/Fayzimurod.svg">
-</a>
-<!-- --- --><br/><br/>
+</a><br/>
 
 <!-- <a href="https://user-badge.committers.top//Fayzimurod">
    <img src="https://user-badge.committers.top/uk/Fayzimurod.svg" alt="Committers Top" />
@@ -172,8 +171,7 @@ pay more attention about listening to music
 </a>
 <a href="https://user-badge.committers.top/uk_private/Fayzimurod">
    <img src="https://user-badge.committers.top/uk_private/Fayzimurod.svg">
-</a>
-<!-- --- --><br/><br/> -->
+</a><br/> -->
 
 <!-- <a href="https://user-badge.committers.top//Fayzimurod">
    <img src="https://user-badge.committers.top/canada/Fayzimurod.svg" alt="Committers Top" />
@@ -183,9 +181,7 @@ pay more attention about listening to music
 </a>
 <a href="https://user-badge.committers.top/canada_private/Fayzimurod">
    <img src="https://user-badge.committers.top/canada_private/Fayzimurod.svg">
-</a>
-
-<!-- --- --><br/><br/> -->
+</a><br/> -->
 
 <a href="https://user-badge.committers.top//Fayzimurod">
   <img src="https://user-badge.committers.top/uzbekistan/Fayzimurod.svg" alt="Committers Top" />
@@ -195,9 +191,7 @@ pay more attention about listening to music
 </a>
 <a href="https://user-badge.committers.top/uzbekistan_private/Fayzimurod">
 <img src="https://user-badge.committers.top/uzbekistan_private/Fayzimurod.svg">
-</a>
-
-<!-- --- --><br/><br/> 
+</a><br/> 
 
 <!-- <a href="https://user-badge.committers.top//Fayzimurod">
   <img src="https://user-badge.committers.top/vietnam/Fayzimurod.svg" alt="Committers Top" />
@@ -207,9 +201,7 @@ pay more attention about listening to music
 </a>
 <a href="https://user-badge.committers.top/vietnam_private/Fayzimurod">
   <img src="https://user-badge.committers.top/vietnam_private/Fayzimurod.svg">
-</a>
-
-<!-- --- --><br/><br/> -->
+</a><br/> -->
 
 <!-- <a href="https://user-badge.committers.top//Fayzimurod">
   <img src="https://user-badge.committers.top/russia/Fayzimurod.svg" alt="Committers Top" />
@@ -219,9 +211,7 @@ pay more attention about listening to music
 </a>
 <a href="https://user-badge.committers.top/russia_private/Fayzimurod">
 <img src="https://user-badge.committers.top/russia_private/Fayzimurod.svg">
-</a>
-
-<!-- --- --><br/><br/> --> 
+</a><br/> --> 
 
 <!-- <a href="https://user-badge.committers.top//Fayzimurod">
   <img src="https://user-badge.committers.top/worldwide/Fayzimurod.svg" alt="Committers Top" />
